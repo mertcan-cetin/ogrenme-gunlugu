@@ -22,5 +22,7 @@ int main() {
     cout << "Ortalama: " << toplam / 5.0 << endl;
     return 0;
 }
+```
+
 ## Kaynak
 [GitHub - C++ Diziler Ders Notu](https://github.com/sinanilyas/cpp/tree/master/Windows/22%20diziler)
