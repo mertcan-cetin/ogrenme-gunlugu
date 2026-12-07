@@ -6,3 +6,4 @@ Bilgisayar mühendisliği derslerimde ve bireysel çalışmalarımda öğrendiğ
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 07.12.2026 | C++ Tek Boyutlu Diziler | [cpp/diziler.md](cpp/diziler.md) |
